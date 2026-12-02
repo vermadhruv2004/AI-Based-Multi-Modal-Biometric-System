@@ -1,0 +1,28 @@
+streamlit                                                   # Frontend Library used for implementing Projects
+
+# Utilitites 
+numpy                                                       # Supports for large, multi-dimensional arrays and matrices, provides fast mathematical and data processing operations
+pandas                                                      # Used for Tabular Operations
+
+# FACE RECOGNITION
+scikit-learn                                                # Used for machine learning, statistical modelling and predictive data analysis.
+dlib-bin                                                    # Helps in detecting face from body using rectangles
+
+git+https://github.com/ageitgey/face_recognition_models     # Calculate face structure using vector embeddings by using this module and Used in detecting vector points.
+
+setuptools<70.0.0                                           # Library used when we direct download library from Github
+ 
+
+supabase                                                    # Provides free database and can be scale in future
+bcrypt                                                      # It provides Hashing Methods in database for preventing data leaks
+
+
+segno                                                       # Helps in generating image QR Code from URL
+pillow                                                      # Helps in image preprocessing in python and provides various image methods like resize, flip, transform, scale , etc
+
+
+
+librosa                                                     # Used for audio and music signal extraction. Convert raw sounds file into data that ML models and Algo can easily understand.
+resemblyzer                                                 # Open Source python library that uses deep learning to analyze, extract and compare unique characteristics of human voices.
+
+webrtcvad-wheels
