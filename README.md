@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SnapClass — AI Attendance System
 
 SnapClass is a Streamlit attendance application for students, teachers, and administrators. It combines face matching, optional voice matching, subject enrollment, attendance review, and attendance analytics backed by Supabase.
@@ -147,3 +148,7 @@ Contributions and issue reports are welcome. When reporting a recognition issue,
 ## License
 
 MIT License
+=======
+# AI-Based-Multi-Modal-Biometric-System
+An AI-Based Multi-Modal Biometric System for Automated Attendance and Student Verification
+>>>>>>> 7af96eae262fdb74266d8a291685b01e3a58e80e
